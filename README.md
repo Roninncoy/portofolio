@@ -6,5 +6,7 @@ HTML, CSS, dan JavaScript biasa, tanpa proses build. Buka `index.html` untuk mel
 
 - `index.html`: halaman utama
 - `cv.html` dan `CV-Fakhrarasya-NFB.pdf`: CV versi web dan PDF
-- `fisika.js`: gambar kristal HfS₂, spektrum Raman, dan tunneling
+- `situs.js`: menu, efek gulir, dan simulasi interaktif
+- `fisika.js`: perhitungan dan gambar tunneling
+- `fonts/`: huruf Hanken Grotesk
 - `img/`: foto. Timpa file dengan nama yang sama untuk menggantinya

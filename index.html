@@ -7,446 +7,133 @@
 <meta name="description" content="Portofolio Fakhrarasya, mahasiswa Fisika UNESA: riset spektrum Raman HfS₂ dengan Quantum ESPRESSO, pengalaman industri, dan konten edukasi fisika kuantum.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://roninncoy.github.io/portofolio/">
+<meta property="og:title" content="Fakhrarasya NFB, portofolio fisika material">
+<meta property="og:description" content="Portofolio Fakhrarasya, mahasiswa Fisika UNESA: riset spektrum Raman HfS₂ dengan Quantum ESPRESSO, pengalaman industri, dan konten edukasi fisika kuantum.">
 <meta property="og:image" content="https://roninncoy.github.io/portofolio/img/pratinjau.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://roninncoy.github.io/portofolio/">
-<meta property="og:title" content="Fakhrarasya NFB, portofolio fisika material">
-<meta property="og:description" content="Portofolio Fakhrarasya, mahasiswa Fisika UNESA: riset spektrum Raman HfS₂ dengan Quantum ESPRESSO, pengalaman industri, dan konten edukasi fisika kuantum.">
-<link rel="stylesheet" href="fonts/fonts.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#4b0a1f">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
-/* Warna diambil dari gambar riset HfS2: marun atom sulfur, perak atom hafnium, hijau laser 532 nm.
-   Huruf: STIX Two Text (huruf jurnal ilmiah) untuk judul dan simbol, Archivo untuk teks. */
-:root{color-scheme:light;--wine:#4b0a1f;--wine2:#651431;--line-w:#87405a;--on-wine:#f7f1f3;--mut-w:#dcbcc6;
---paper:#fff;--silver:#eceaec;--ink:#2a0713;--mut:#6a4a55;--line:#d9d2d5;--laser:#3dff7a;--field:#5cf08c;
---ease:cubic-bezier(.22,1,.36,1);--serif:"STIX Two Text","STIX Two Math",Cambria,Georgia,serif}
+/* Monokrom: warna hanya datang dari foto dan gambar riset. Satu huruf: Hanken Grotesk. */
+:root{color-scheme:dark;--k:#1b1b1b;--k2:#262626;--w:#f4f4f4;--mk:#b8b8b8;--mw:#565656;--lk:#444;--lw:#cfcfcf;--e:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--wine)}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip;accent-color:var(--wine)}
-h1,h2,h3,p,dl,dd,figure{margin:0}
-h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance}
-h2{font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-.02em}
-h3{font-size:clamp(24px,2.3vw,30px);line-height:1.16;letter-spacing:-.01em}
-a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
-img{display:block;max-width:100%}
-::selection{background:var(--laser);color:var(--ink)}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,20px)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:-999px;top:8px;z-index:50;background:var(--laser);color:var(--ink);padding:12px 16px}.skip:focus{left:16px}
-.sym{font-family:var(--serif);font-style:italic}.sym sub{font-style:normal;font-size:.7em;line-height:0}
-.mut{color:var(--mut)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:8px;border:1px solid currentColor;background:none;color:inherit;font:500 16px/1 Archivo,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .16s,color .16s,border-color .16s,transform .16s}
-.btn:active{transform:scale(.98)}
-.btn.main{background:var(--laser);border-color:var(--laser);color:var(--ink)}
-.btn.main:hover{background:#b4ffcb;border-color:#b4ffcb}
-.wine .btn:not(.main):hover{background:var(--on-wine);color:var(--wine)}
-.wine{background:var(--wine);color:var(--on-wine)}
-section.pad{padding-block:clamp(72px,9vw,128px)}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--k)}
+body{margin:0;font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;color:var(--w);background:var(--k);overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2,h3{font-weight:500;text-wrap:balance}
+a{color:inherit;text-underline-offset:6px;text-decoration-thickness:1px}img{display:block;max-width:100%}
+h2{font-size:clamp(38px,6vw,88px);line-height:1;letter-spacing:-.04em}
+::selection{background:var(--w);color:var(--k)}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+.p{padding-inline:max(4vw,20px)}section{padding-block:clamp(80px,10vw,152px)}
+.light{background:var(--w);color:var(--k)}.mut{color:var(--mk)}.light .mut{color:var(--mw)}
+.skip{position:absolute;left:-999px;top:8px;z-index:60;background:#fff;color:#000;padding:12px 16px}.skip:focus{left:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:600;line-height:1;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s,color .18s,transform .18s}
+.btn:active{transform:scale(.98)}.btn.main{background:var(--w);color:var(--k);border-color:var(--w)}.btn.main:hover{background:#cfcfcf;border-color:#cfcfcf}.btn:not(.main):hover{background:var(--w);color:var(--k)}
+.light .btn.main{background:var(--k);color:var(--w);border-color:var(--k)}.light .btn.main:hover{background:#444}.light .btn:not(.main):hover{background:var(--k);color:var(--w)}
 
 /* navigasi */
-.top{position:sticky;top:0;z-index:30;background:var(--wine);color:var(--on-wine)}
-.top .wrap{display:flex;align-items:center;gap:28px;min-height:64px}
-.brand{margin-right:auto;font:500 20px/1 var(--serif);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.top nav{display:flex;align-items:center;gap:28px}
-.top nav a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-size:16px;text-decoration:none;box-shadow:inset 0 0 0 var(--laser);transition:box-shadow .2s var(--ease)}
-.top nav a:not(.btn):hover,.top nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--laser)}
-.top .btn{min-height:44px;padding:0 16px}
-#menuBtn{display:none}
+.top{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:32px;min-height:68px;transition:background-color .25s}
+.top.solid{background:var(--k)}
+.brand{margin-right:auto;font-weight:600;font-size:18px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;opacity:0;transition:opacity .25s;pointer-events:none}
+.solid .brand,.open .brand{opacity:1;pointer-events:auto}
+.top nav{display:flex;gap:32px}.top nav a{font-weight:500;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;background:linear-gradient(currentColor,currentColor) 0 80%/0 1px no-repeat;transition:background-size .3s var(--e)}
+.top nav a:hover,.top nav a[aria-current]{background-size:100% 1px}#mb{display:none}
 
-/* pembuka: kristal + laser + spektrum */
-.hero{position:relative;overflow:hidden;display:grid;grid-template-rows:1fr auto;min-height:clamp(620px,calc(100svh - 64px),880px)}
-#kristal{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
-#kristal:active{cursor:grabbing}
-.hero .txt{position:relative;align-self:center;width:100%;pointer-events:none;padding-block:32px}
-.hero .txt>*{max-width:560px}.hero .txt a{pointer-events:auto}
-h1{font-size:clamp(42px,5.7vw,80px);line-height:1;letter-spacing:-.03em}
-.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.55;margin-top:24px;color:var(--mut-w);max-width:47ch!important}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.spek{position:relative}
-.spek .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 12px;margin-bottom:12px}
-.spek .out{font-size:15px;color:var(--mut-w);font-variant-numeric:tabular-nums;margin-right:8px}
-.spek .out b{font-weight:500;color:var(--laser)}
-.mode{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line-w);background:var(--wine);color:var(--on-wine);font:500 15px/1 Archivo,sans-serif;cursor:pointer;transition:background-color .16s,color .16s,border-color .16s}
-.mode .sym{font-size:19px;margin-right:4px}
-.mode:hover{border-color:var(--on-wine)}
-.mode[aria-pressed=true]{background:var(--on-wine);color:var(--wine);border-color:var(--on-wine)}
-#spek{display:block;width:100%;height:128px}
-#spek text{font:13px Archivo,sans-serif;fill:var(--mut-w)}
-.note{font-size:14px;color:var(--mut-w);padding-block:4px 16px}
+/* pembuka */
+.hero{position:relative;height:100svh;min-height:600px;max-height:1100px;padding-block:0;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero .ph{position:absolute;top:0;right:0;width:56%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hero::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,var(--k) 90%)}
+.hero .in{position:relative;z-index:1;padding-bottom:40px}
+h1{font-size:clamp(54px,15.4vw,248px);line-height:.86;letter-spacing:-.055em;margin-left:-.04em;overflow:hidden;padding-bottom:.14em;white-space:nowrap}h1 span{display:inline-block}
+.sub{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-top:16px}.sub p{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:46ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
 
 /* tentang */
-.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:end}
-.about img{width:100%;height:auto;border-radius:4px}
-.about h2{font-size:clamp(28px,3.4vw,44px);line-height:1.18;letter-spacing:-.015em;font-weight:400}
-.skills{margin-top:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
-.skills div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 24px;padding-block:16px;border-bottom:1px solid var(--line)}
-.skills dt{font-weight:600}.skills dd{color:var(--mut)}
+.say{font-size:clamp(32px,5vw,76px);line-height:1.08;letter-spacing:-.035em;max-width:19em;font-weight:500}
+.say span{color:#7d7d7d;transition:color .4s}.say span.l{color:var(--w)}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:clamp(56px,8vw,112px)}.sk dt{font-weight:600;margin-bottom:8px}
 
 /* riset */
-.riset{background:var(--silver)}
-.riset .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px 64px;align-items:end;margin-bottom:40px}
-.riset figure{background:#fbf9f4;border-radius:4px;overflow:hidden}
-.riset img{width:100%;height:auto}
-.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px}
-.steps h3{margin-bottom:8px}
-.steps p{color:var(--mut)}
+.rh{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:24px 48px;align-items:end;margin-bottom:clamp(32px,5vw,64px)}
+.fig{overflow:hidden;background:#e4e2db}.fig img{width:100%;height:auto}
+.st{list-style:none;margin:clamp(32px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px}
+.st h3{font-size:clamp(24px,2.4vw,34px);line-height:1.1;letter-spacing:-.025em;margin-bottom:12px}
 
-/* garis waktu */
-.gantt{margin-top:48px;position:relative;display:grid;gap:8px;--n:17}
-.axis{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));font-size:14px;color:var(--mut);border-bottom:1px solid var(--ink);padding-bottom:8px}
-.axis span{white-space:nowrap}
-.row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
-.row a{display:flex;align-items:center;min-height:52px;padding:0 16px;border-radius:4px;background:var(--silver);color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;transition:background-color .16s,color .16s}
-.row a.r{background:var(--wine);color:var(--on-wine)}
-.row a:hover{background:var(--field);color:var(--ink)}
-.row .out{align-self:center;padding-left:12px;white-space:nowrap;font-weight:500}
-.jobs{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(56px,7vw,96px) clamp(24px,4vw,56px)}
-.job{display:grid;gap:24px;align-content:start}
-.job img{width:100%;height:auto;object-fit:cover;border-radius:4px}
-.job .org{font-weight:600;margin-top:8px}
-.job .when{color:var(--mut)}
-.job ul{margin:16px 0 0;padding-left:20px}.job li{margin-top:8px}.job li::marker{color:var(--mut)}
-.job.big{grid-column:1/-1;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px);align-items:end}
-.job.big img{aspect-ratio:4/5;object-position:50% 78%}
-.job.half{grid-column:span 6}.job.half img{aspect-ratio:4/3}
-.job.line{grid-column:1/-1;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(24px,4vw,56px);border-top:1px solid var(--line);padding-top:32px}
-.job.line ul{margin-top:0}
+/* pengalaman */
+.xp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,104px);margin-top:clamp(40px,5vw,72px)}
+.stage{position:sticky;top:92px;align-self:start;height:min(calc(100vh - 124px),720px);overflow:hidden;background:var(--k2)}
+.sl{position:absolute;inset:0;clip-path:inset(100% 0 0 0);transition:clip-path .8s var(--e)}.sl.on{clip-path:inset(0)}
+.sl img{width:100%;height:100%;object-fit:cover}.sl p{height:100%;display:flex;align-items:end;padding:32px;background:var(--w);color:var(--k);font-size:clamp(36px,4vw,60px);line-height:1;letter-spacing:-.04em;font-weight:500}
+.job{min-height:58vh;display:flex;flex-direction:column;justify-content:center;padding-block:40px;border-top:1px solid var(--lk)}.job:last-child{border-bottom:1px solid var(--lk)}
+.job h3{font-size:clamp(44px,6.4vw,96px);line-height:.95;letter-spacing:-.045em;margin-bottom:20px}.org{font-weight:600;font-size:19px;line-height:1.4}
+.job ul{margin:20px 0 0;padding-left:20px;max-width:58ch}.job li{margin-top:8px}.inl{display:none}
 
 /* karya */
-.demos{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);margin-top:48px}
-.demo{display:grid;grid-template-rows:auto auto 1fr;gap:20px;align-content:start}
-.scr{background:var(--wine2);border-radius:4px;overflow:hidden;height:340px;position:relative}
-#tunnel{display:block;width:100%;height:100%}
-.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;min-height:48px}
-.ctl label{font-weight:500}
-input[type=range]{flex:1 1 160px;height:44px;margin:0;accent-color:var(--laser);cursor:pointer}
-.big-n{font:500 30px/1 var(--serif);color:var(--laser);font-variant-numeric:tabular-nums}
-.demo p{color:var(--mut-w);max-width:60ch}
-.demo h3{margin-bottom:8px}
-.demo .go{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:500}
-.demo .go:hover,.others a:hover{text-decoration-color:var(--laser);text-decoration-thickness:2px}
-.pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;justify-items:center;height:100%;position:relative}
-.pair::before{content:"";position:absolute;left:25%;right:25%;top:50%;border-top:2px dashed var(--mut-w);transition:opacity .3s}
-.pair.done::before{opacity:.25}
-.spin{position:relative;width:min(38%,116px);min-width:88px;aspect-ratio:1;border-radius:50%;background:#e6e8ec;display:grid;place-items:center;color:var(--wine)}
-.spin.b{background:#e0506f;color:var(--ink)}
-.spin svg{width:62%;transition:transform .5s var(--ease)}
-.pair:not(.done) .dn{opacity:.4}.pair:not(.done) .up{opacity:.4}
-.pair.done .spin .dn{display:none}
-.spin .lab{position:absolute;top:calc(100% + 12px);font-size:15px;color:var(--on-wine);white-space:nowrap}
-.others{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line-w)}
-.others li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) minmax(0,2fr);gap:4px 32px;align-items:baseline;padding-block:24px;border-bottom:1px solid var(--line-w)}
-ul.others{list-style:none;padding:0;margin-bottom:0}
-.others p{color:var(--mut-w)}.others a{justify-self:end;font-weight:500;display:inline-flex;min-height:44px;align-items:center}
+.dm{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:clamp(32px,4vw,64px);margin-top:clamp(40px,5vw,72px)}
+.scr{height:380px;background:var(--k);color:var(--w);overflow:hidden}.scr canvas{display:block;width:100%;height:100%}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;min-height:80px;padding-bottom:12px;font-weight:500}input[type=range]{flex:1 1 150px;height:44px;margin:0;accent-color:var(--k);cursor:pointer;color-scheme:light}
+.num{font-size:32px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.dm h3,.ot h3{font-size:clamp(26px,2.6vw,38px);line-height:1.1;letter-spacing:-.03em}.dm h3{margin-bottom:8px}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.go:hover{text-decoration-thickness:3px}
+.pair{display:grid;grid-template-columns:1fr 1fr;place-items:center;height:100%;position:relative}.pair::before{content:"";position:absolute;left:25%;right:25%;top:50%;border-top:2px dashed var(--mk);transition:opacity .3s}.pair.done::before{opacity:.25}
+.spin{position:relative;width:min(38%,120px);min-width:88px;aspect-ratio:1;border-radius:50%;background:var(--w);color:var(--k);display:grid;place-items:center}.spin.b{background:#8c8c8c;color:#000}.spin svg{width:60%;transition:transform .5s var(--e)}
+.pair:not(.done) path{opacity:.35}.pair.done .dn{display:none}.lab{position:absolute;top:calc(100% + 12px);color:var(--w);white-space:nowrap;font-size:16px}
+.ot{list-style:none;padding:0;margin:clamp(48px,6vw,88px) 0 0}.ot li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) auto;gap:4px 32px;align-items:baseline;padding-block:24px;border-top:1px solid var(--lw)}.ot li:last-child{border-bottom:1px solid var(--lw)}
 
-/* pendidikan */
-.edu{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px clamp(24px,4vw,56px)}
-.sch{display:grid;gap:40px}
-.sch>div+div{border-top:1px solid var(--line);padding-top:32px}
-.gpa{font:500 clamp(56px,7vw,96px)/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:lining-nums;margin-top:20px}
-.gpa small{font:500 17px Archivo,sans-serif;letter-spacing:0;color:var(--mut);margin-left:8px}
+/* pendidikan, kontak */
+.ed{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(32px,6vw,104px)}.ed h3{font-size:clamp(24px,2.4vw,34px);line-height:1.15;letter-spacing:-.025em;margin-bottom:8px}.ed .bl{border-top:1px solid var(--lk);padding-block:28px}.ed .bl:first-child{border:0;padding-top:0}
+.gpa{font-size:clamp(88px,13vw,200px);line-height:.9;letter-spacing:-.06em;font-weight:500;margin-top:24px}.gpa small{font-size:18px;letter-spacing:0;margin-left:12px;color:var(--mk)}
+.mail{display:inline-block;margin:32px 0 40px;font-size:clamp(28px,7.4vw,124px);line-height:1.05;letter-spacing:-.05em;font-weight:500;text-decoration-thickness:.03em;text-underline-offset:.12em;overflow-wrap:anywhere}.mail:hover{text-decoration-thickness:.07em}
+.kt h2{font-size:clamp(28px,3.4vw,48px);line-height:1.1;letter-spacing:-.03em;max-width:22em}#status{min-height:28px;margin-top:16px}footer{padding-block:28px;font-size:15px;color:var(--mk)}
 
-/* kontak */
-.kontak{background:var(--field)}
-.mail{display:inline-block;margin:24px 0 32px;font:500 clamp(28px,5.6vw,76px)/1.1 var(--serif);letter-spacing:-.02em;text-decoration-thickness:2px;text-underline-offset:.14em;overflow-wrap:anywhere}
-.kontak .btn:hover{background:var(--ink);color:var(--field)}
-.kontak .btn.main{background:var(--ink);border-color:var(--ink);color:#fff}
-.kontak .btn.main:hover{background:var(--wine2)}
-.status{min-height:28px;margin-top:16px}
-footer{background:var(--field);font-size:15px;padding-bottom:32px}
-
-/* masuk layar: tampil penuh bila skrip atau gerak tidak aktif */
-.motion .gantt .row a{clip-path:inset(0 100% 0 0);transition:clip-path .9s var(--ease),background-color .16s,color .16s}
-.motion .gantt.in .row a{clip-path:inset(0 0 0 0)}
-.motion .gantt .row:nth-child(3) a{transition-delay:.12s,0s,0s}.motion .gantt .row:nth-child(4) a{transition-delay:.24s,0s,0s}.motion .gantt .row:nth-child(5) a{transition-delay:.36s,0s,0s}
-.motion .scan img{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease)}.motion .scan.in img{clip-path:inset(0 0 0 0)}
-
-@media(max-width:1000px){.demos{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:1100px){.hero .txt>*{max-width:43vw!important}}
-@media(max-width:820px){
- #menuBtn{display:inline-flex}
- .top nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--wine);padding:8px max(4vw,20px) 24px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line-w)}
- .top nav.open{display:flex}.top nav a:not(.btn){min-height:52px;font-size:20px}.top nav .btn{margin-top:12px;min-height:48px}
- .hero{min-height:0;display:block}.hero .txt{padding-block:32px 0}.hero .txt>*{max-width:none!important}
- .space{height:340px}#kristal{height:auto}
- .spek .bar{justify-content:flex-start}.spek .out{flex-basis:100%}
- #spek{height:104px}
- .about,.riset .head,.edu,.job.big,.job.line{grid-template-columns:minmax(0,1fr)}
- .about figure{max-width:420px}
- .steps{grid-template-columns:minmax(0,1fr)}
- .job.half{grid-column:1/-1}.job.big img{max-width:380px}
- .row a{padding:0 12px;font-size:15px}
- .axis span:nth-child(n+2){font-size:13px}
- .others li{grid-template-columns:minmax(0,1fr)}.others a{justify-self:start}
- .skills div{grid-template-columns:minmax(0,1fr)}
- .scr{height:280px}
+/* gerak: isi tetap terlihat bila skrip mati atau gerak dikurangi */
+@keyframes z{from{scale:1.08;opacity:.2}}@keyframes u{from{translate:0 105%}}
+.motion .ph img{animation:z 2.2s var(--e) both}.motion h1 span{animation:u 1s var(--e) both;animation-delay:calc(var(--n)*45ms)}
+.motion .fig img{clip-path:inset(0 0 100% 0);scale:1.06;transition:clip-path 1.2s var(--e),scale 1.6s var(--e)}.motion .fig.v img{clip-path:inset(0);scale:1}
+@media(max-width:900px){
+ #mb{display:inline-flex;min-height:44px}.top.open{background:var(--k)}
+ .top nav{display:none;position:fixed;inset:68px 0 0;background:var(--k);flex-direction:column;gap:0;padding:16px max(4vw,20px)}.open nav{display:flex}.top nav a{font-size:36px;letter-spacing:-.03em;min-height:60px;align-self:start}
+ .hero{max-height:900px}.hero .ph{width:100%;height:80%;-webkit-mask:linear-gradient(#000 55%,transparent 96%);mask:linear-gradient(#000 55%,transparent 96%)}
+ .rh,.st,.xp,.dm,.ed{grid-template-columns:minmax(0,1fr)}.sk{grid-template-columns:repeat(2,minmax(0,1fr))}.ot li{grid-template-columns:minmax(0,1fr)}
+ .stage{display:none}.inl{display:block;margin-bottom:28px}.inl img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.job{min-height:0}.scr{height:300px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{transition:none!important}}
-@media print{.top,.hero canvas,.spek{display:none}}
+@media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Langsung ke isi</a>
-<header class="top"><div class="wrap">
-<a class="brand" href="#main">Fakhrarasya NFB</a>
-<button class="btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Navigasi utama">
-<a href="#riset">Riset</a><a href="#pengalaman">Pengalaman</a><a href="#karya">Karya</a><a href="#pendidikan">Pendidikan</a><a href="#kontak">Kontak</a>
-<a class="btn" href="cv.html">Lihat CV</a>
-</nav>
-</div></header>
-
+<header class="top p" id="top"><a class="brand" href="#main">Fakhrarasya</a>
+<nav id="nav" aria-label="Navigasi utama"><a href="#riset">Riset</a><a href="#pengalaman">Pengalaman</a><a href="#karya">Karya</a><a href="#pendidikan">Pendidikan</a><a href="#kontak">Kontak</a></nav>
+<button class="btn" id="mb" type="button" aria-expanded="false" aria-controls="nav">Menu</button></header>
 <main id="main">
-<section class="hero wine" aria-labelledby="hi">
-<canvas id="kristal" role="img" aria-label="Model tiga lapis kristal HfS2 yang ditembak laser hijau. Atom sulfur marun dan atom hafnium perak bergetar mengikuti mode Raman yang dipilih."></canvas>
-<div class="wrap txt">
-<h1 id="hi">Fakhrarasya menghitung getaran atom</h1>
-<p class="lead">Mahasiswa Fisika UNESA. Pernah magang riset di BRIN dan magang industri di Gree, dan membuat video fisika kuantum di Instagram. Terbuka untuk bekerja.</p>
-<div class="acts"><a class="btn main" href="cv.html">Lihat CV</a><a class="btn" href="#kontak">Hubungi saya</a></div>
-</div>
-<div class="space" id="space" aria-hidden="true"></div>
-<div class="spek"><div class="wrap">
-<div class="bar">
-<p class="out" id="out" aria-live="polite"></p>
-<button class="mode" type="button" data-m="Eg" aria-pressed="false"><span class="sym">E<sub>g</sub></span>sejajar lapisan</button>
-<button class="mode" type="button" data-m="A1g" aria-pressed="true"><span class="sym">A<sub>1g</sub></span>tegak lurus</button>
-<button class="mode" type="button" id="pause">Jeda gerak</button>
-</div>
-</div>
-<svg id="spek" role="img" aria-label="Spektrum Raman skematis dengan puncak Eg di sekitar 260 dan A1g di sekitar 325 per sentimeter"></svg>
-<p class="note wrap">Skema 1T-HfS₂, geser kristalnya untuk memutar. Amplitudo diperbesar; posisi puncak dibaca dari gambar riset di bawah.</p>
-</div>
-</section>
+<section class="hero p" aria-labelledby="n"><div class="ph"><img src="img/foto.jpg" alt="Fakhrarasya berkemeja putih dan berkacamata bening" width="600" height="741" fetchpriority="high"></div>
+<div class="in"><h1 id="n" aria-label="Fakhrarasya">Fakhrarasya</h1><div class="sub"><p>Mahasiswa Fisika UNESA. Menghitung sifat material, membuat video fisika kuantum, dan memotret. Terbuka untuk bekerja.</p><div class="acts"><a class="btn main" href="cv.html">Lihat CV</a><a class="btn" href="#kontak">Hubungi saya</a></div></div></div></section>
 
-<section class="pad" id="tentang" aria-labelledby="t-t">
-<div class="wrap about">
-<figure><img src="img/foto.jpg" alt="Fakhrarasya berkemeja putih dan berkacamata bening" width="600" height="741"></figure>
-<div>
-<h2 id="t-t">Saya mahasiswa fisika yang menghitung sifat material dengan komputer, lalu menjelaskan fisika kuantum lewat video singkat</h2>
-<dl class="skills">
-<div><dt>Komputasi dan riset</dt><dd>Quantum ESPRESSO, xmgrace, Python, LaTeX, Visual Studio Code</dd></div>
-<div><dt>Analisis data</dt><dd>Analisis statistik, SPSS, Microsoft Excel</dd></div>
-<div><dt>Desain dan media</dt><dd>Adobe Illustrator, Adobe Lightroom, fotografi, konten edukasi fisika</dd></div>
-<div><dt>Interpersonal</dt><dd>Negosiasi, kerja tim, pemecahan masalah</dd></div>
-</dl>
-</div>
-</div>
-</section>
+<section class="p" id="tentang" aria-label="Tentang saya"><p class="say" id="say">Saya mahasiswa fisika yang menghitung sifat material dengan komputer, lalu menjelaskan fisika kuantum lewat video singkat.</p>
+<dl class="sk"><div><dt>Komputasi dan riset</dt><dd class="mut">Quantum ESPRESSO, xmgrace, Python, LaTeX, Visual Studio Code</dd></div><div><dt>Analisis data</dt><dd class="mut">Analisis statistik, SPSS, Microsoft Excel</dd></div><div><dt>Desain dan media</dt><dd class="mut">Adobe Illustrator, Adobe Lightroom, fotografi, desain grafis, konten edukasi fisika</dd></div><div><dt>Interpersonal</dt><dd class="mut">Negosiasi, kerja tim, pemecahan masalah</dd></div></dl></section>
 
-<section class="pad riset" id="riset" aria-labelledby="r-t">
-<div class="wrap">
-<div class="head"><h2 id="r-t">Spektrum Raman HfS₂, dihitung dari prinsip pertama di BRIN</h2>
-<p class="mut">Magang di Pusat Riset Fisika Kuantum, BRIN, Juli 2025 sampai Januari 2026. Tujuh bulan di BRIN Cibinong, Jawa Barat, dikerjakan jarak jauh.</p></div>
-<figure class="scan"><img src="img/brin.jpg" alt="Gambar riset: laser 532 nm melewati polarisator lalu mengenai lapisan 1T bulk HfX2. Grafik di kanan menunjukkan spektrum Raman HfS2 dengan puncak Eg dan A1g beserta arah getarnya." width="996" height="516"></figure>
-<ol class="steps">
-<li><h3>Menghitung</h3><p>Dispersi fonon dan spektrum Raman HfS₂ dengan Quantum ESPRESSO: SCF, k-point, cutoff energi, relax, vc-relax, dan phonon.</p></li>
-<li><h3>Membaca hasil</h3><p>Memvisualisasikan output dengan xmgrace, lalu menginterpretasi mode vibrasi dan puncak Raman.</p></li>
-<li><h3>Menuliskannya</h3><p>Menyusun laporan ilmiah dan menerjemahkan materi Quantum ESPRESSO ke Bahasa Indonesia di Overleaf (LaTeX).</p></li>
-</ol>
-</div>
-</section>
+<section class="light p" id="riset" aria-labelledby="r"><div class="rh"><h2 id="r">Spektrum Raman HfS₂ di BRIN</h2><p class="mut">Magang tujuh bulan di Pusat Riset Fisika Kuantum, BRIN Cibinong, dikerjakan jarak jauh. Juli 2025 sampai Januari 2026.</p></div>
+<figure class="fig io"><img src="img/brin.jpg" width="996" height="516" alt="Gambar riset: laser 532 nm melewati polarisator lalu mengenai lapisan 1T bulk HfX2. Grafik di kanan menunjukkan spektrum Raman HfS2 dengan puncak Eg dan A1g beserta arah getarnya."></figure>
+<ol class="st"><li><h3>Menghitung</h3><p class="mut">Dispersi fonon dan spektrum Raman HfS₂ dengan Quantum ESPRESSO: SCF, k-point, cutoff energi, relax, vc-relax, dan phonon.</p></li><li><h3>Membaca hasil</h3><p class="mut">Memvisualisasikan output dengan xmgrace, lalu menginterpretasi mode vibrasi dan puncak Raman.</p></li><li><h3>Menuliskannya</h3><p class="mut">Menyusun laporan ilmiah dan menerjemahkan materi Quantum ESPRESSO ke Bahasa Indonesia di Overleaf (LaTeX).</p></li></ol></section>
 
-<section class="pad" id="pengalaman" aria-labelledby="p-t">
-<div class="wrap">
-<h2 id="p-t">Empat peran dalam 17 bulan</h2>
-<div class="gantt" id="gantt"></div>
-<div class="jobs">
-<article class="job big" id="gree">
-<img src="img/gree.jpg" alt="Fakhrarasya di depan logo Gree di kantor PT Gree Electric Appliances Indonesia" width="380" height="598">
-<div><h3>Intern Consultant Installer</h3><p class="org">PT Gree Electric Appliances Indonesia</p><p class="when">Maret sampai Juli 2026, di lokasi, Gambir, Jakarta</p>
-<ul><li>Menjalani magang di lokasi sebagai konsultan instalasi produk Gree.</li><li>Mengolah dan menganalisis data pekerjaan instalasi untuk mendukung keputusan tim.</li><li>Bernegosiasi dengan pelanggan selama proses konsultasi dan instalasi.</li></ul></div>
-</article>
-<article class="job half" id="workshirt">
-<img src="img/workshirt.jpg" style="object-position:50% 82%" alt="Workshirt Fisika UNESA dengan tulisan Physics di punggung" width="336" height="382">
-<div><h3>Ketua Acara</h3><p class="org">Himpunan Mahasiswa Prodi Fisika UNESA</p><p class="when">September 2025, Surabaya</p>
-<ul><li>Menjadi ketua pelaksana pembuatan workshirt Fisika UNESA, bagian dari merchandise prodi fisika.</li></ul></div>
-</article>
-<article class="job half" id="himafi">
-<img src="img/himafi.jpg" style="object-position:50% 37%" alt="Fakhrarasya bersama empat pengurus himpunan berjaket prodi fisika" width="800" height="1210">
-<div><h3>Staf Kewirausahaan</h3><p class="org">Himpunan Mahasiswa Prodi Fisika UNESA</p><p class="when">Maret 2025 sampai Februari 2026, Surabaya</p>
-<ul><li>Ikut mengerjakan merchandise prodi fisika di departemen kewirausahaan.</li><li>Menangani dokumentasi dan kebutuhan IT pada beberapa program kerja himpunan.</li></ul></div>
-</article>
-<article class="job line">
-<div><h3>Ketua Divisi II PUBG Mobile</h3><p class="org">E-sport Paper Id</p><p class="when">2021 sampai 2022</p></div>
-<ul><li>Memimpin tim, menyusun strategi, serta menganalisis dan merencanakan taktik pertandingan.</li><li>Mengorganisir turnamen internal dan eksternal; tim menjuarai turnamen tingkat kabupaten.</li></ul>
-</article>
-</div>
-</div>
-</section>
+<section class="p" id="pengalaman" aria-labelledby="x"><h2 id="x">Pengalaman lain</h2><div class="xp"><div class="stage" aria-hidden="true"><div class="sl on"><img src="img/gree.jpg" alt="" width="380" height="598" style="object-position:50% 78%"></div><div class="sl"><img src="img/workshirt.jpg" alt="" width="336" height="382" style="object-position:70% 80%"></div><div class="sl"><img src="img/himafi.jpg" alt="" width="800" height="1210" style="object-position:50% 45%"></div><div class="sl"><p>Juara turnamen tingkat kabupaten</p></div></div><div><article class="job" id="gree"><div class="inl"><img src="img/gree.jpg" alt="Fakhrarasya di depan logo Gree di kantor PT Gree Electric Appliances Indonesia" width="380" height="598" style="object-position:50% 78%"></div><h3>Gree</h3><p class="org">Intern Consultant Installer, PT Gree Electric Appliances Indonesia</p><p class="mut">Maret sampai Juli 2026, di lokasi, Gambir, Jakarta</p><ul><li>Menjalani magang di lokasi sebagai konsultan instalasi produk Gree.</li><li>Mengolah dan menganalisis data pekerjaan instalasi untuk mendukung keputusan tim.</li><li>Bernegosiasi dengan pelanggan selama proses konsultasi dan instalasi.</li></ul></article><article class="job" id="workshirt"><div class="inl"><img src="img/workshirt.jpg" alt="Workshirt Fisika UNESA dengan tulisan Physics di punggung" width="336" height="382" style="object-position:70% 80%"></div><h3>Workshirt</h3><p class="org">Ketua Acara, Himpunan Mahasiswa Prodi Fisika UNESA</p><p class="mut">September 2025, Surabaya</p><ul><li>Menjadi ketua pelaksana pembuatan workshirt Fisika UNESA, bagian dari merchandise prodi fisika.</li></ul></article><article class="job" id="himafi"><div class="inl"><img src="img/himafi.jpg" alt="Fakhrarasya bersama empat pengurus himpunan berjaket prodi fisika" width="800" height="1210" style="object-position:50% 45%"></div><h3>HIMA Fisika</h3><p class="org">Staf Kewirausahaan, Himpunan Mahasiswa Prodi Fisika UNESA</p><p class="mut">Maret 2025 sampai Februari 2026, Surabaya</p><ul><li>Ikut mengerjakan merchandise prodi fisika di departemen kewirausahaan.</li><li>Menangani dokumentasi dan kebutuhan IT pada beberapa program kerja himpunan.</li></ul></article><article class="job" id="esport"><h3>E-sport</h3><p class="org">Ketua Divisi II PUBG Mobile, E-sport Paper Id</p><p class="mut">2021 sampai 2022</p><ul><li>Memimpin tim, menyusun strategi, serta menganalisis dan merencanakan taktik pertandingan.</li><li>Mengorganisir turnamen internal dan eksternal; tim menjuarai turnamen tingkat kabupaten.</li></ul></article></div></div></section>
 
-<section class="pad wine" id="karya" aria-labelledby="k-t">
-<div class="wrap">
-<h2 id="k-t">Coba sendiri isi video saya</h2>
-<div class="demos">
-<article class="demo">
-<div class="scr"><canvas id="tunnel" role="img" aria-label="Gelombang elektron datang dari kiri, sebagian menembus dinding dan muncul di kanan dengan amplitudo lebih kecil"></canvas></div>
-<div class="ctl"><label for="tebal">Tebal dinding <span id="tebalN"></span></label><input id="tebal" type="range" min="1" max="10" step="0.5" value="3"><span><span class="big-n" id="peluang"></span> menembus</span></div>
-<div><h3>Quantum Tunneling</h3><p>Partikel bisa muncul di balik dinding yang secara klasik mustahil ditembus. Di sini elektron 1 eV menghadapi dinding 2 eV: makin tebal dindingnya, makin kecil peluangnya.</p>
-<a class="go" href="https://www.instagram.com/fakhrarasya/reel/DfNFMyyoADV/">Tonton reel Quantum Tunneling</a></div>
-</article>
-<article class="demo">
-<div class="scr"><div class="pair" id="pair">
-<div class="spin a"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="up" d="M20 34V6M10 16 20 6l10 10"/><path class="dn" d="M20 6v28M10 24l10 10 10-10"/></svg><span class="lab" id="la">belum diukur</span></div>
-<div class="spin b"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="up" d="M20 34V6M10 16 20 6l10 10"/><path class="dn" d="M20 6v28M10 24l10 10 10-10"/></svg><span class="lab" id="lb">belum diukur</span></div>
-</div></div>
-<div class="ctl"><button class="btn main" id="ukur" type="button">Ukur partikel kiri</button><span id="tally" role="status"></span></div>
-<div><h3>Quantum Entanglement</h3><p>Dua partikel yang terhubung: mengukur satu langsung memberi tahu keadaan pasangannya. Hasilnya acak, tetapi pada sumbu yang sama selalu berlawanan.</p>
-<a class="go" href="https://www.instagram.com/fakhrarasya/reel/DfPI3qWoPvQ/">Tonton reel Quantum Entanglement</a></div>
-</article>
-</div>
-<ul class="others">
-<li><h3>The Heritage of Argopuro</h3><p>Video tentang Pegunungan Argopuro, kolaborasi bersama @tediprasetiyo22, Februari 2025.</p><a href="https://www.instagram.com/tediprasetiyo22/reel/DGVLm4Nz-yj/">Tonton video</a></li>
-<li><h3>Workshirt Fisika UNESA</h3><p>Workshirt untuk mahasiswa Fisika UNESA, saya pimpin sebagai ketua acara, September 2025.</p><a href="#workshirt">Lihat perannya</a></li>
-</ul>
-</div>
-</section>
+<section class="light p" id="karya" aria-labelledby="k"><h2 id="k">Coba sendiri isi video saya</h2><div class="dm">
+<article><div class="scr"><canvas id="tun" role="img" aria-label="Gelombang elektron datang dari kiri, sebagian menembus dinding dan muncul di kanan dengan amplitudo lebih kecil"></canvas></div><div class="ctl"><label for="tebal">Tebal dinding <span id="tn"></span></label><input id="tebal" type="range" min="1" max="10" step="0.5" value="3"><span><span class="num" id="pl"></span> menembus</span><button class="btn" id="ps" type="button">Jeda gerak</button></div><h3>Quantum Tunneling</h3><p class="mut">Partikel bisa muncul di balik dinding yang secara klasik mustahil ditembus. Di sini elektron 1 eV menghadapi dinding 2 eV: makin tebal dindingnya, makin kecil peluangnya.</p><a class="go" href="https://www.instagram.com/fakhrarasya/reel/DfNFMyyoADV/">Tonton reel Quantum Tunneling</a></article>
+<article><div class="scr"><div class="pair" id="pair"><div class="spin"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="up" d="M20 34V6M10 16 20 6l10 10"/><path class="dn" d="M20 6v28M10 24l10 10 10-10"/></svg><span class="lab" id="la">belum diukur</span></div><div class="spin b"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="up" d="M20 34V6M10 16 20 6l10 10"/><path class="dn" d="M20 6v28M10 24l10 10 10-10"/></svg><span class="lab" id="lb">belum diukur</span></div></div></div><div class="ctl"><button class="btn main" id="uk" type="button">Ukur partikel kiri</button><span id="ty" role="status"></span></div><h3>Quantum Entanglement</h3><p class="mut">Dua partikel yang terhubung: mengukur satu langsung memberi tahu keadaan pasangannya. Hasilnya acak, tetapi pada sumbu yang sama selalu berlawanan.</p><a class="go" href="https://www.instagram.com/fakhrarasya/reel/DfPI3qWoPvQ/">Tonton reel Quantum Entanglement</a></article></div>
+<ul class="ot"><li><h3>The Heritage of Argopuro</h3><p class="mut">Video tentang Pegunungan Argopuro, kolaborasi bersama @tediprasetiyo22, Februari 2025.</p><a class="go" href="https://www.instagram.com/tediprasetiyo22/reel/DGVLm4Nz-yj/">Tonton video</a></li></ul></section>
 
-<section class="pad" id="pendidikan" aria-labelledby="e-t">
-<div class="wrap edu">
-<h2 id="e-t">Pendidikan dan sertifikat</h2>
-<div class="sch">
-<div><h3>S.Si Fisika, Universitas Negeri Surabaya</h3><p class="mut">Agustus 2023 sampai Juli 2027 (perkiraan lulus). Mata kuliah relevan: Statistika, Fisika Komputasi, Fisika Modern, Mekanika.</p><p class="gpa">3,45<small>IPK</small></p></div>
-<div><h3>SMA Negeri Tanjungsari</h3><p class="mut">2019 sampai 2022</p></div>
-<div><h3>Sertifikat</h3><p class="mut">Kemampuan Bahasa Inggris Level B1</p><p class="mut">Training Public Speaking oleh FEST</p></div>
-</div>
-</div>
-</section>
+<section class="p" id="pendidikan" aria-labelledby="e"><div class="ed"><h2 id="e">Pendidikan</h2><div><div class="bl"><h3>S.Si Fisika, Universitas Negeri Surabaya</h3><p class="mut">Agustus 2023 sampai Juli 2027 (perkiraan lulus). Mata kuliah relevan: Statistika, Fisika Komputasi, Fisika Modern, Mekanika.</p><p class="gpa">3,45<small>IPK</small></p></div><div class="bl"><h3>SMA Negeri Tanjungsari</h3><p class="mut">2019 sampai 2022</p></div><div class="bl"><h3>Sertifikat</h3><p class="mut">Kemampuan Bahasa Inggris Level B1</p><p class="mut">Training Public Speaking oleh FEST</p></div></div></div></section>
 
-<section class="pad kontak" id="kontak" aria-labelledby="c-t">
-<div class="wrap">
-<h2 id="c-t">Ada riset, data, atau konten fisika yang perlu dikerjakan?</h2>
-<a class="mail" href="mailto:fadeltjs02@gmail.com">fadeltjs02@gmail.com</a>
-<div class="acts" style="margin-top:0">
-<button class="btn main" id="copy" type="button">Salin alamat email</button>
-<a class="btn" href="CV-Fakhrarasya-NFB.pdf" download>Unduh CV (PDF)</a>
-<a class="btn" href="https://www.linkedin.com/in/fakhrarasya-nfb-388b32247/">LinkedIn</a>
-<a class="btn" href="https://www.instagram.com/fakhrarasya/">Instagram</a>
-</div>
-<p class="status" id="status" role="status"></p>
-</div>
-</section>
+<section class="light p kt" id="kontak" aria-labelledby="c"><h2 id="c">Ada riset, data, atau konten fisika yang perlu dikerjakan?</h2><a class="mail" href="mailto:fadeltjs02@gmail.com">fadeltjs02@gmail.com</a><div class="acts"><button class="btn main" id="copy" type="button">Salin alamat email</button><a class="btn" href="CV-Fakhrarasya-NFB.pdf" download>Unduh CV (PDF)</a><a class="btn" href="https://www.linkedin.com/in/fakhrarasya-nfb-388b32247/">LinkedIn</a><a class="btn" href="https://www.instagram.com/fakhrarasya/">Instagram</a></div><p id="status" role="status"></p></section>
 </main>
-<footer><div class="wrap">Fakhrarasya Nabili Fadhel Berkahi, Sumedang, Jawa Barat. Desember 2026.</div></footer>
-
+<footer class="p">Fakhrarasya Nabili Fadhel Berkahi, Sumedang, Jawa Barat. Desember 2026.</footer>
 <script src="fisika.js"></script>
-<script>
-{
-const $=i=>document.getElementById(i),F=window.Fisika,root=document.documentElement;
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const id1=(v,d)=>v.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d});
-if(!reduce)root.classList.add('motion');
-let paused=reduce;
-
-/* menu */
-const nav=$('nav'),mb=$('menuBtn');
-const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',String(o));mb.textContent=o?'Tutup':'Menu';};
-mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
-nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus();}});
-
-/* garis waktu: bulan ke-1 = Maret 2025, bulan ke-17 = Juli 2026 */
-const BARS=[['himafi','Staf Kewirausahaan, HIMA Fisika',1,12,'HIMA Fisika'],['riset','Riset Raman, BRIN',5,7,'Riset, BRIN'],['workshirt','Ketua Acara',7,1],['gree','Gree',13,5]];
-$('gantt').innerHTML='<div class="axis" aria-hidden="true">'+[[1,'Mar 2025'],[7,'Sep'],[13,'Mar 2026']].map(([c,t])=>'<span style="grid-column:'+c+'/span 4;grid-row:1">'+t+'</span>').join('')+'</div>'+
- BARS.map(([h,t,s,n,m])=>'<div class="row">'+(n===1?'<a href="#'+h+'" class="r" style="grid-column:'+s+';padding:0" aria-label="'+t+', 1 bulan"></a><span class="out" style="grid-column:'+(s+1)+'/-1" aria-hidden="true">'+t+', workshirt</span>':'<a href="#'+h+'"'+(h==='himafi'?'':' class="r"')+' style="grid-column:'+s+'/span '+n+'" aria-label="'+t+', '+n+' bulan">'+(m&&innerWidth<640?m:t)+'</a>')+'</div>').join('');
-
-/* kristal */
-const cv=$('kristal'),hero=cv.parentElement,space=$('space'),g=cv.getContext('2d');
-let mode='A1g',yaw=.3,sway=0,drag=null,W=0,H=0,dpr=1,t=0,t0=null,wE=.18,wA=1;
-function size(c){const r=c.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);c.width=Math.round(r.width*dpr);c.height=Math.round(r.height*dpr);return[r.width,r.height];}
-function layout(){
-  if(innerWidth<=820){cv.style.top=space.offsetTop+'px';cv.style.bottom='auto';cv.style.height='340px';}else cv.style.cssText='';
-  [W,H]=size(cv);
-}
-function drawCrystal(on){
-  g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
-  const m=innerWidth<=820,s=m?Math.min(W/27,13.5):Math.min(W/50,H/36,30),cx=m?W*.5:Math.max(W*.735,W*.5+s*6),cy=m?H*.58:H*.43;
-  F.crystal(g,{t,on,mode,yaw:yaw+sway,cx,cy,s,from:m?[-20,H*.04]:[cx-s*13,-20],to:[W+20,m?H*.02:cy-s*13.5],arrows:paused});
-}
-/* spektrum */
-const sp=$('spek');
-function drawSpek(){
-  const w=sp.clientWidth,h=sp.clientHeight,b=h-26,x=c=>c/400*w;let d='M0 '+b;
-  for(let c=1;c<=400;c+=(Math.abs(c-260)<14||Math.abs(c-325)<14)?.4:2)d+='L'+x(c).toFixed(1)+' '+(b-F.spectrum(c,wE,wA)*(b-22)).toFixed(1);
-  let s='<path d="'+d+'L'+w+' '+b+'" fill="none" stroke="#3dff7a" stroke-width="2" stroke-linejoin="round"/><line x1="0" x2="'+w+'" y1="'+(b+1)+'" y2="'+(b+1)+'" stroke="#87405a"/>';
-  for(const c of [100,200,300])s+='<text x="'+x(c)+'" y="'+(h-6)+'" text-anchor="middle">'+c+'</text><line x1="'+x(c)+'" x2="'+x(c)+'" y1="'+b+'" y2="'+(b+6)+'" stroke="#87405a"/>';
-  s+='<text x="'+(w-20)+'" y="'+(h-6)+'" text-anchor="end">cm⁻¹</text>';
-  sp.innerHTML=s;
-}
-function setMode(m){mode=m;document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===m)));
-  $('out').innerHTML='Laser 532 nm masuk, <b>'+id1(F.stokes(F.MODES[m].cm),1)+' nm</b> keluar';
-  if(paused){[wE,wA]=target();drawCrystal(9);drawSpek();}}
-const target=()=>mode==='Eg'?[1,.18]:[.18,1];
-document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
-cv.addEventListener('pointerdown',e=>{drag=[e.clientX,yaw];cv.setPointerCapture(e.pointerId);});
-cv.addEventListener('pointermove',e=>{if(!drag)return;yaw=drag[1]+(e.clientX-drag[0])*.006;if(paused)drawCrystal(9);});
-for(const n of ['pointerup','pointercancel'])cv.addEventListener(n,()=>{drag=null;});
-
-/* tunneling */
-const tc=$('tunnel'),tg=tc.getContext('2d'),tr=$('tebal');let TW=0,TH=0,tt=0;
-function drawTun(){tg.setTransform(dpr,0,0,dpr,0,0);F.tunnel(tg,TW,TH,tt,+tr.value);}
-function readTun(){const a=+tr.value,p=F.transmit(a)*100;$('tebalN').textContent=id1(a,1)+' Å';$('peluang').textContent=id1(p,p<.1?3:p<10?2:1)+'%';tr.setAttribute('aria-valuetext',id1(a,1)+' angstrom, peluang menembus '+id1(p,2)+' persen');drawTun();}
-tr.addEventListener('input',readTun);
-
-/* entanglement: keadaan singlet, sumbu ukur sama */
-let up=0,n=0,busy=false;
-$('ukur').addEventListener('click',()=>{if(busy)return;const pair=$('pair'),[A,B]=pair.querySelectorAll('svg');
-  const show=()=>{const u=Math.random()<.5;n++;if(u)up++;pair.classList.add('done');A.style.transform=u?'':'rotate(180deg)';B.style.transform=u?'rotate(180deg)':'';
-    $('la').textContent=u?'atas':'bawah';$('lb').textContent=u?'pasti bawah':'pasti atas';$('tally').textContent='Kiri atas '+up+' dari '+n+', berlawanan '+n+' dari '+n;$('ukur').textContent='Ukur pasangan baru';busy=false;};
-  if(pair.classList.contains('done')&&!reduce){busy=true;pair.classList.remove('done');A.style.transform=B.style.transform='';$('la').textContent=$('lb').textContent='belum diukur';setTimeout(show,450);}else show();});
-
-/* putaran gambar: hanya yang sedang terlihat */
-let seeH=true,seeT=false,last=0;
-const vis=new IntersectionObserver(es=>es.forEach(e=>{if(e.target===hero)seeH=e.isIntersecting;else seeT=e.isIntersecting;}));vis.observe(hero);vis.observe(tc);
-function frame(ts){
-  if(paused)return;const dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(t0===null)t0=0;
-  if(seeH){t+=dt;t0+=dt;if(!drag)sway=.14*Math.sin(t*.3);const [a,b]=target(),k=1-Math.exp(-dt*7),on=F.ease((t0-.8)/.9);wE+=(a*on-wE)*k;wA+=(b*on-wA)*k;drawCrystal(t0);if(Math.abs(a-wE)+Math.abs(b-wA)>.002)drawSpek();}
-  if(seeT){tt+=dt;drawTun();}
-  requestAnimationFrame(frame);
-}
-function setPause(p){paused=p;$('pause').textContent=p?'Jalankan gerak':'Jeda gerak';if(p){[wE,wA]=target();drawCrystal(9);drawSpek();}else{last=performance.now();requestAnimationFrame(frame);}}
-$('pause').addEventListener('click',()=>setPause(!paused));
-function all(){layout();[TW,TH]=size(tc);drawCrystal(paused?9:t0||0);drawSpek();readTun();}
-let rz=0;addEventListener('resize',()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(all);});
-if(!reduce){wE=wA=0;}
-all();setMode('A1g');setPause(reduce);
-document.fonts?.ready.then(all);
-
-/* masuk layar */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.2});
-for(const e of [$('gantt'),...document.querySelectorAll('.scan')])io.observe(e);
-/* penanda bagian aktif */
-const links=[...nav.querySelectorAll('a[href^="#"]')];
-const spy=new IntersectionObserver(es=>es.forEach(e=>{const l=links.find(a=>a.hash==='#'+e.target.id);if(l)e.isIntersecting?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current');}),{rootMargin:'-45% 0px -50% 0px'});
-links.forEach(a=>{const s=document.querySelector(a.hash);if(s)spy.observe(s);});
-
-$('copy').addEventListener('click',async()=>{const st=$('status');try{await navigator.clipboard.writeText('fadeltjs02@gmail.com');st.textContent='Alamat email sudah disalin.';}catch(_){st.textContent='Browser menolak menyalin otomatis. Salin manual: fadeltjs02@gmail.com';}});
-/* CV PDF: in the Claude viewer a plain download link does nothing, so save through the downloads capability; elsewhere the plain link works. */
-(async()=>{
-  const links=[...document.querySelectorAll('a[href="CV-Fakhrarasya-NFB.pdf"]')];
-  if(!links.length||!window.claude||typeof window.claude.use!=='function')return;
-  const dl=await window.claude.use('downloads');
-  if(!dl){links.forEach(a=>{(a.closest('li')||a).hidden=true;});return;}
-  let blob=null;
-  fetch('CV-Fakhrarasya-NFB.pdf').then(r=>r.ok?r.blob():null).then(b=>{blob=b;}).catch(()=>{});
-  const say=t=>{const st=$('status');if(st)st.textContent=t;};
-  links.forEach(a=>a.addEventListener('click',async e=>{
-    e.preventDefault();
-    try{
-      const data=blob||await fetch('CV-Fakhrarasya-NFB.pdf').then(r=>{if(!r.ok)throw 0;return r.blob();});
-      await dl.save({filename:'CV-Fakhrarasya-NFB.pdf',data});
-      say('CV (PDF) sudah diunduh.');
-    }catch(err){
-      if(err&&err.code==='declined')return;
-      if(err&&err.code==='rate_limited'){say('Tunggu sebentar, lalu coba lagi.');return;}
-      say('PDF tidak bisa diunduh di tampilan ini. Buka "Lihat CV" lalu cetak sebagai PDF.');
-    }
-  }));
-})();
-}
-</script>
+<script src="situs.js"></script>
 </body>
 </html>
